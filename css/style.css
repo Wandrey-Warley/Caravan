@@ -1,18 +1,30 @@
+/* Caravan — estilos próprios (o Bootstrap vem de css/bootstrap.min.css).
+   Regra: só o que o Bootstrap não cobre fica aqui. */
+
+/* Compensa a navbar fixa no topo, senão o conteúdo fica escondido atrás dela. */
 body {
   padding-top: 75px;
 }
+
+/* Sombra suave usada na navbar e em cards. */
 .box-shadow {
   box-shadow: 0 0 2px 4px rgba(0, 0, 0, .05),
   0 0 4px 8px rgba(0, 0, 0, .05);
 }
+
+/* Altura fixa dos ícones da seção "Vantagens" para alinhar os cards. */
 .icone {
   height: 100px;
 }
+
+/* Citação da home: imagem de fundo cobrindo toda a seção. */
 #home-quote {
   background: url('../img/bg-quote.jpg') center center;
   background-size: cover;
 }
 
+/* Mobile (até 767px): a navbar deixa de ser fixa — no mobile ela ocupava
+   espaço demais e o padding do body não fazia mais sentido. */
 @media (max-width: 767px) {
   #home-quote .display-4{
     font-size: 2.5rem;
@@ -24,8 +36,10 @@ body {
     position: relative;
   }
 }
+
+/* Lista de benefícios de cada plano (planos.html e inscricao.html). */
 .plano li{
-  padding: 1rem;  
+  padding: 1rem;
 }
 .plano li + li {
   border-top: 2px solid rgba(0, 0, 0, .08);

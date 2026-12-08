@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
   <head>
-    <title>Caravan - Increva-se</title>
+    <title>Caravan - Inscreva-se</title>
     
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Inscreva-se na Caravan e programe a viagem do seu sonho. Escolha o plano Gold ou Platinum.">
     
-    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
 
-  <!-- Modal -->
-  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="ModalDeLogin" aria-hidden="true">
+  <!-- ========== Modal de login (repetido em todas as páginas) ========== -->
+  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="modalLoginTitulo" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-content">
         <div class="modal-header">
@@ -24,12 +25,12 @@
         <div class="modal-body">
           <form>
             <div class="form-group">
-              <label for="inputEmail">Email</label>
-              <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp">
+              <label for="modalInputEmail">Email</label>
+              <input type="email" class="form-control" id="modalInputEmail" name="email" aria-describedby="emailHelp" required>
             </div>
             <div class="form-group">
-              <label for="inputSenha">Senha</label>
-              <input type="password" class="form-control" id="inputSenha">
+              <label for="modalInputSenha">Senha</label>
+              <input type="password" class="form-control" id="modalInputSenha" name="senha" required>
             </div>
             <button type="submit" class="btn btn-primary">Entrar na Conta</button>
             <small class="form-text text-muted">Esqueceu a senha?
@@ -41,7 +42,7 @@
       </div>
     </div>
   </div>
-  <!-- Fecha Modal -->
+  <!-- ========== Fim do modal de login ========== -->
 
   <!-- Navbar no topo da tela -->
     <nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top p-3 box-shadow"> 
@@ -89,31 +90,31 @@
           <div class="form-row">
             <div class="col-md-6 form-group">
               <label for="inputNome">Nome</label>
-              <input type="text" class="form-control" id="inputNome" placeholder="Nome completo">
+              <input type="text" class="form-control" id="inputNome" name="nome" placeholder="Nome completo" required>
             </div>
             <div class="col-md-6 form-group">
-              <label for="inputNome">CPF</label>
-              <input type="text" class="form-control" id="inputNome" placeholder="xxx.xxx.xxx-xx">
+              <label for="inputCPF">CPF</label>
+              <input type="text" class="form-control" id="inputCPF" name="cpf" placeholder="xxx.xxx.xxx-xx" inputmode="numeric" required>
             </div>
             <div class="col-md-6 form-group">
               <label for="inputEmail">Email</label>
-              <input type="text" class="form-control" id="inputNome" placeholder="Seu Email">
+              <input type="email" class="form-control" id="inputEmail" name="email" placeholder="Seu Email" required>
             </div>
             <div class="col-md-6 form-group">
               <label for="inputSenha">Senha</label>
-              <input type="password" class="form-control" id="inputNome" placeholder="Senha de acesso">
+              <input type="password" class="form-control" id="inputSenha" name="senha" placeholder="Senha de acesso" required>
             </div>
             <div class="col-md-12 form-group">
-              <label for="inputEndereço">Endereço</label>
-              <input type="text" class="form-control" id="inputNome" placeholder="Rua Brasil, n° 500, Bairro Botafogo">
+              <label for="inputEndereco">Endereço</label>
+              <input type="text" class="form-control" id="inputEndereco" name="endereco" placeholder="Rua Brasil, n° 500, Bairro Botafogo" required>
             </div>
             <div class="col-md-6 form-group">
-              <label for="cidades">Cidade</label>
-              <input type="text" class="form-control" id="inputNome">
+              <label for="inputCidade">Cidade</label>
+              <input type="text" class="form-control" id="inputCidade" name="cidade" required>
             </div>
             <div class="col-md-3 col-6 form-group">
-              <label for="inputNome">Estado</label>
-              <select class="form-control" id="cidades">
+              <label for="inputEstado">Estado</label>
+              <select class="form-control" id="inputEstado" name="estado" required>
                 <option>Selecione</option>
                 <option>Goiás</option>
                 <option>Rio de Janeiro</option>
@@ -123,7 +124,7 @@
             </div>
             <div class="col-md-3 col-6 form-group">
               <label for="inputCep">CEP</label>
-              <input type="text" class="form-control" id="inputCep" placeholder="xxxxx-xxx">
+              <input type="text" class="form-control" id="inputCep" name="cep" placeholder="xxxxx-xxx" inputmode="numeric" required>
             </div>
           </div>
           <div class="bg-light rounded shadow p-3 form-group">
@@ -138,35 +139,44 @@
                 <div class="form-row">
                   <div class="col-md-6 form-group">
                     <label for="inputNomeCartão">Nome no Cartão</label>
-                    <input type="text" class="form-control" id="inputNomeCartão" placeholder="Nome impresso no Cartão">
+                    <input type="text" class="form-control" id="inputNomeCartao" name="nomeCartao" placeholder="Nome impresso no Cartão" required>
                   </div>
                   <div class="col-md-3 col-6 form-group">
-                    <label for="inputNome">Mês</label>
-                    <select class="form-control" id="cidades">
+                    <label for="inputMes">Mês</label>
+                    <select class="form-control" id="inputMes" name="mes" required>
                       <option>Validade</option>
                       <option>01</option>
                       <option>02</option>
                       <option>03</option>
                       <option>04</option>
+                      <option>05</option>
+                      <option>06</option>
+                      <option>07</option>
+                      <option>08</option>
+                      <option>09</option>
+                      <option>10</option>
+                      <option>11</option>
+                      <option>12</option>
                     </select>
                   </div>
                   <div class="col-md-3 col-6 form-group">
-                    <label for="inputNome">Ano</label>
-                    <select class="form-control" id="cidades">
+                    <label for="inputAno">Ano</label>
+                    <select class="form-control" id="inputAno" name="ano" required>
                       <option>Validade</option>
-                      <option>2022</option>
-                      <option>2023</option>
-                      <option>2024</option>
-                      <option>2025</option>
+                      <option>2026</option>
+                      <option>2027</option>
+                      <option>2028</option>
+                      <option>2029</option>
+                      <option>2030</option>
                     </select>
                   </div>
                   <div class="col-md-6 form-group">
                     <label for="inputNumero">Número do Cartão</label>
-                    <input type="text" class="form-control" id="inputNumero" placeholder="1234 1234 1234 1234">
+                    <input type="text" class="form-control" id="inputNumero" name="numeroCartao" placeholder="1234 1234 1234 1234" inputmode="numeric" required>
                   </div>
                   <div class="col-md-6 form-group">
                     <label for="inputCodigo">Código de Segurança</label>
-                    <input type="text" class="form-control" id="inputCodigo" placeholder="***">
+                    <input type="text" class="form-control" id="inputCodigo" name="codigoSeguranca" placeholder="***" inputmode="numeric" maxlength="4" required>
                   </div>
                 </div>
               </div>
@@ -174,10 +184,10 @@
                 <p class="p-3 h5">Clique em contratar plano que enviaremos um boleto para o seu e-mail.</p>
               </div>
               <div class="custom-control custom-checkbox mt-5">
-                <input type="checkbox" class="custom-control-input" id="termosCheck">
+                <input type="checkbox" class="custom-control-input" id="termosCheck" required>
                 <label class="custom-control-label" for="termosCheck"><p>Concordo com os <a href="">Termos e Condições.</a></p></label>
               </div>
-              <a href="#" type="submit" class="btn btn-primary btn-lg">Contratar Plano</a>   
+              <button type="submit" class="btn btn-primary btn-lg">Contratar Plano</button>   
             </div>
           </div>
         </form>
@@ -192,16 +202,15 @@
                 <li>→ Tudo pago pela empresa</li>
                 <li>→ Ingressos para festas</li>
               </ul>
-              <form action="">
-                <div class="form-group">
-                  <select class="form-control bg-light" id="inputCidades">
-                    <option>Selecione a cidade</option>
-                    <option>California</option>
-                    <option>Paris</option>
-                    <option>Dublin</option>
-                  </select>
-                </div>
-              </form>
+              <div class="form-group">
+                <label for="inputCidadePlano" class="sr-only">Selecione a cidade</label>
+                <select class="form-control bg-light" id="inputCidadePlano" name="cidadePlano">
+                  <option>Selecione a cidade</option>
+                  <option>California</option>
+                  <option>Paris</option>
+                  <option>Dublin</option>
+                </select>
+              </div>
               <div class="row mt-4 text-center">
                 
                 <div class="col">
@@ -224,7 +233,7 @@
             <ul class="list-unstyled">
               <li><a href="planos.html">Planos</a></li>
               <li><a href="contato.html">Contato</a></li>
-              <li><a href="incricao.html">Inscreva-se</a></li>
+              <li><a href="inscricao.html">Inscreva-se</a></li>
             </ul>
           </div>
           <div class="col-md-3 col-6">
@@ -246,10 +255,9 @@
           <div class="col-md-2 col-6">
             <h4 class="h6">REDES SOCIAIS</h4>
             <ul class="list-unstyled text-secondary">
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a>
-              </li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a></li>
             </ul>
           </div>
         </div>
@@ -262,9 +270,9 @@
 
       
       
-      <script type="text/javascript" src="js/jquery-3.2.1.slim.min.js"></script>
-      <script type="text/javascript" src="js/popper.min.js"></script>
-      <script type="text/javascript" src="js/bootstrap.js"></script>
-      <script type="text/javascript" src="js/app.js"></script>
+      <script defer src="js/jquery-3.2.1.slim.min.js"></script>
+      <script defer src="js/popper.min.js"></script>
+      <script defer src="js/bootstrap.js"></script>
+      <script defer src="js/app.js"></script>
   </body>
 </html>

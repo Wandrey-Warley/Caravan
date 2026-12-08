@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
   <head>
-    <title>Caravan</title>
+    <title>Caravan - Viagens e Excursões</title>
     
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Caravan — realize a viagem do seu sonho. Excursões para Califórnia, Paris e Dublin, com planos Gold e Platinum.">
     
-    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
 
-  <!-- Modal -->
-  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="ModalDeLogin" aria-hidden="true">
+  <!-- ========== Modal de login (repetido em todas as páginas) ========== -->
+  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="modalLoginTitulo" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-content">
         <div class="modal-header">
@@ -24,12 +25,12 @@
         <div class="modal-body">
           <form>
             <div class="form-group">
-              <label for="inputEmail">Email</label>
-              <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp">
+              <label for="modalInputEmail">Email</label>
+              <input type="email" class="form-control" id="modalInputEmail" name="email" aria-describedby="emailHelp" required>
             </div>
             <div class="form-group">
-              <label for="inputSenha">Senha</label>
-              <input type="password" class="form-control" id="inputSenha">
+              <label for="modalInputSenha">Senha</label>
+              <input type="password" class="form-control" id="modalInputSenha" name="senha" required>
             </div>
             <button type="submit" class="btn btn-primary">Entrar na Conta</button>
             <small class="form-text text-muted">Esqueceu a senha?
@@ -41,7 +42,7 @@
       </div>
     </div>
   </div>
-  <!-- Fecha Modal -->
+  <!-- ========== Fim do modal de login ========== -->
 
     <nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top p-3 box-shadow"> 
       <a class="navbar-brand" href="index.html">
@@ -78,6 +79,7 @@
       </div>
     </nav>
 
+    <!-- ========== Hero: carousel + chamada + cadastro rápido ========== -->
     <section class="container-fluid">
       <div class="row bg-dark text-white">
 
@@ -98,13 +100,13 @@
                   </div>
                 </div>
                 <div class="carousel-item">
-                  <img class="d-block w-100" src="./img/paris.jpg" alt="Paris">
+                  <img class="d-block w-100" src="./img/paris.jpg" alt="Paris" loading="lazy">
                   <div class="carousel-caption">
                     <h3 class="display-4">Paris</h3>
                   </div>
                 </div>
                 <div class="carousel-item">
-                  <img class="d-block w-100" src="./img/dublin.jpg" alt="Dublin">
+                  <img class="d-block w-100" src="./img/dublin.jpg" alt="Dublin" loading="lazy">
                   <div class="carousel-caption">
                     <h3 class="display-4">Dublin</h3>
                   </div>
@@ -114,11 +116,11 @@
             </div>
             <a class="carousel-control-prev" href="#carouselCitys" role="button" data-slide="prev">
               <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <!-- <span class="sr-only"></span> -->
+              <span class="sr-only">Anterior</span>
             </a>
             <a class="carousel-control-next" href="#carouselCitys" role="button" data-slide="next">
               <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <!-- <span class="sr-only"></span> -->
+              <span class="sr-only">Próximo</span>
             </a>
         </div>
       </div>
@@ -132,10 +134,10 @@
       
           <form>
             <div class="input-group input-group-lg">
-              <input type="text" class="form-control" placeholder="E-mail" aria-label="Email">
+              <input type="email" class="form-control" placeholder="E-mail" aria-label="Email" name="email" required>
               
               <span class="input-group-append input-group-lg">
-                <button class="btn btn-primary" type="button">Inscreva-se</button>
+                <button class="btn btn-primary" type="submit">Inscreva-se</button>
               </span>
             </div>
           </form>
@@ -150,6 +152,7 @@
 
   
 
+    <!-- ========== Vantagens ========== -->
     <section class="py-5 bg-light text-center">
 
       <div class="container">
@@ -162,7 +165,7 @@
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/passaporte.svg" alt="Passaporte">
+              <img src="img/icones/passaporte.svg" alt="Passaporte" loading="lazy" width="100" height="100">
             </div>
             <h3>Documentos</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
@@ -170,23 +173,23 @@
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/passagens.svg" alt="Passagens">
+              <img src="img/icones/passagens.svg" alt="Passagens" loading="lazy" width="100" height="100">
             </div>
-            <h3>Documentos</h3>
+            <h3>Passagens</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
           </div>   
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/translado.svg" alt="Translado">
+              <img src="img/icones/translado.svg" alt="Translado" loading="lazy" width="100" height="100">
             </div>
-            <h3>Documentos</h3>
+            <h3>Translado</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
           </div>   
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/praias.svg" alt="Praias">
+              <img src="img/icones/praias.svg" alt="Praias" loading="lazy" width="100" height="100">
             </div>
             <h3>Praias</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
@@ -194,7 +197,7 @@
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/bagagens.svg" alt="Bagagens">
+              <img src="img/icones/bagagens.svg" alt="Bagagens" loading="lazy" width="100" height="100">
             </div>
             <h3>Bagagens</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
@@ -202,7 +205,7 @@
 
           <div class="col-xl-4 col-md-6">
             <div class="icone d-flex justify-content-center">
-              <img src="img/icones/turismo.svg" alt="Turismo">
+              <img src="img/icones/turismo.svg" alt="Turismo" loading="lazy" width="100" height="100">
             </div>
             <h3>Turismo</h3>
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo, nemo nulla.</p>
@@ -284,7 +287,7 @@
             <ul class="list-unstyled">
               <li><a href="planos.html">Planos</a></li>
               <li><a href="contato.html">Contato</a></li>
-              <li><a href="incricao.html">Inscreva-se</a></li>
+              <li><a href="inscricao.html">Inscreva-se</a></li>
             </ul>
           </div>
           <div class="col-md-3 col-6">
@@ -306,10 +309,9 @@
           <div class="col-md-2 col-6">
             <h4 class="h6">REDES SOCIAIS</h4>
             <ul class="list-unstyled text-secondary">
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a>
-              </li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a></li>
             </ul>
           </div>
         </div>
@@ -322,9 +324,9 @@
 
       
       
-      <script type="text/javascript" src="js/jquery-3.2.1.slim.min.js"></script>
-      <script type="text/javascript" src="js/popper.min.js"></script>
-      <script type="text/javascript" src="js/bootstrap.js"></script>
-      <script type="text/javascript" src="js/app.js"></script>
+      <script defer src="js/jquery-3.2.1.slim.min.js"></script>
+      <script defer src="js/popper.min.js"></script>
+      <script defer src="js/bootstrap.js"></script>
+      <script defer src="js/app.js"></script>
   </body>
 </html>

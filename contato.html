@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
   <head>
     <title>Caravan - Contato</title>
     
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Fale com a Caravan: tire dúvidas, peça informações sobre excursões e planos de viagem.">
     
-    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
 
-  <!-- Modal -->
-  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="ModalDeLogin" aria-hidden="true">
+  <!-- ========== Modal de login (repetido em todas as páginas) ========== -->
+  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="modalLoginTitulo" aria-hidden="true">
     <div class="modal-dialog">
       <div class="modal-content">
         <div class="modal-header">
@@ -24,12 +25,12 @@
         <div class="modal-body">
           <form>
             <div class="form-group">
-              <label for="inputEmail">Email</label>
-              <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp">
+              <label for="modalInputEmail">Email</label>
+              <input type="email" class="form-control" id="modalInputEmail" name="email" aria-describedby="emailHelp" required>
             </div>
             <div class="form-group">
-              <label for="inputSenha">Senha</label>
-              <input type="password" class="form-control" id="inputSenha">
+              <label for="modalInputSenha">Senha</label>
+              <input type="password" class="form-control" id="modalInputSenha" name="senha" required>
             </div>
             <button type="submit" class="btn btn-primary">Entrar na Conta</button>
             <small class="form-text text-muted">Esqueceu a senha?
@@ -41,7 +42,7 @@
       </div>
     </div>
   </div>
-  <!-- Fecha Modal -->
+  <!-- ========== Fim do modal de login ========== -->
 
   <!-- Navbar no topo da tela -->
     <nav class="navbar navbar-expand-sm navbar-light bg-light fixed-top p-3 box-shadow"> 
@@ -89,15 +90,15 @@
           <form class="bg-light shadow p-4 rounded">
             <div class="form-group">
               <label for="nomeCliente">Nome</label>
-              <input type="email" class="form-control" id="nomeCliente" >
+              <input type="text" class="form-control" id="nomeCliente" name="nome" required>
             </div>
             <div class="form-group">
               <label for="inputEmail">Email</label>
-              <input type="password" class="form-control" id="inputEmail">
+              <input type="email" class="form-control" id="inputEmail" name="email" required>
             </div>
             <div class="form-group">
               <label for="mensagem">Mensagem</label>
-              <textarea class="form-control" id="mensagem" rows="3"></textarea>
+              <textarea class="form-control" id="mensagem" name="mensagem" rows="3" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
           </form>
@@ -105,7 +106,7 @@
         <div class="col-md">
           <h2 class="h6">NOSSO ENDEREÇO</h2>
           <a href="https://goo.gl/maps/pKZ722AJTi1hJwAj6">
-            <img src="img/mapa.png" alt="Endereço da empresa" class="img-fluid rounded shadow mb-4">
+            <img src="img/mapa.png" alt="Endereço da empresa" class="img-fluid rounded shadow mb-4" loading="lazy">
           </a>
             <h2 class="h6">DADOS DE CONTATO</h2>
             <ul class="list-unstyled text-secondary">
@@ -182,7 +183,7 @@
             <ul class="list-unstyled">
               <li><a href="planos.html">Planos</a></li>
               <li><a href="contato.html">Contato</a></li>
-              <li><a href="incricao.html">Inscreva-se</a></li>
+              <li><a href="inscricao.html">Inscreva-se</a></li>
             </ul>
           </div>
           <div class="col-md-3 col-6">
@@ -204,10 +205,9 @@
           <div class="col-md-2 col-6">
             <h4 class="h6">REDES SOCIAIS</h4>
             <ul class="list-unstyled text-secondary">
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a>
-              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a>
-              </li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Facebook</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Twitter</a></li>
+              <li><a href="#" class="btn btn-outline-secondary btn-sm btn-block mb-2" style="max-width: 140px">Youtube</a></li>
             </ul>
           </div>
         </div>
@@ -220,9 +220,9 @@
 
       
       
-      <script type="text/javascript" src="js/jquery-3.2.1.slim.min.js"></script>
-      <script type="text/javascript" src="js/popper.min.js"></script>
-      <script type="text/javascript" src="js/bootstrap.js"></script>
-      <script type="text/javascript" src="js/app.js"></script>
+      <script defer src="js/jquery-3.2.1.slim.min.js"></script>
+      <script defer src="js/popper.min.js"></script>
+      <script defer src="js/bootstrap.js"></script>
+      <script defer src="js/app.js"></script>
   </body>
 </html>
